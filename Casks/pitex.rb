@@ -1,6 +1,6 @@
 cask "pitex" do
-  version "1.2.2"
-  sha256 "7a0629f26b6ec6d891abafd002b331730aca9e0734ca767bed38d0781bfa14b1"
+  version "1.2.3"
+  sha256 "d4db54f8b38c0812f8a6b81b794973e59271260959cdc2e808837bddedc74b98"
 
   url "https://github.com/jaehwan-2ee/pitex/releases/download/v#{version}/Pitex-v#{version}-macos-arm64.dmg"
   name "Pitex"
