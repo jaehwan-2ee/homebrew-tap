@@ -1,6 +1,6 @@
 cask "pitex@nightly" do
-  version "1.2.10-nightly.202612140730"
-  sha256 "fe6b69ae1411edf9cfe14d31a45e472d9871085931377cf2d825932cee346506"
+  version "1.2.11-nightly.202612151346"
+  sha256 "86c7ac5384820715ef77e711b9a1d0f503027784d2a355800d20947e76c7ef0f"
   url "https://github.com/jaehwan-2ee/pitex/releases/download/nightly/Pitex-Nightly-#{version}-macos-arm64.dmg"
   name "Pitex Nightly"
   desc "Native LaTeX environment"
